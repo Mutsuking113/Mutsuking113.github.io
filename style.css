@@ -10,3 +10,9 @@ a { color: #0969da; }
   .meta { color: #9198a1; }
   a { color: #4493f8; }
 }
+h3 { font-size: 1.1em; margin: 0 0 .3em; }
+.app { display: flex; gap: 16px; align-items: flex-start; }
+.app img { flex: none; border-radius: 16px; }
+.app p { margin: .4em 0; }
+.links { font-size: .95em; }
+.lang { text-align: right; font-size: .9em; margin: 0; }
